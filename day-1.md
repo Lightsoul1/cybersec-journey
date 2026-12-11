@@ -71,12 +71,12 @@ Initial research on each discovered service. Everything is to be verified and te
 
 ---
 
-## 🛠️ Problems I hit & how I fixed them
+## 📝 Observations
 
-> *(Write 2–3 lines in your own words: anything that confused you or didn't work the first time, and how you solved it.)*
-
-- ...
-
+- Setup went smoothly; I already had a Kali VM, so I only needed to import Metasploitable and configure the host-only network.
+- **Timezone mismatch:** Nmap timestamped my scan as `-0600` (US Central), while I'm in India (`+0530`). My Kali VM's timezone is misconfigured. Correct, consistent time matters in security because logs from different machines are matched by timestamp during investigations.
+- 977 of 1,000 scanned ports were closed (they replied with "reset"), and only 23 were open, but those 23 include several critical services.
+- Port 1524 surprised me: it's an open root shell with no password, which is the worst possible exposure.
 ---
 
 ## 📚 What I learned
