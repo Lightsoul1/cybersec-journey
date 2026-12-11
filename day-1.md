@@ -16,7 +16,7 @@
 - **Hypervisor:** VirtualBox
 - **Why host-only?** Metasploitable is deliberately vulnerable. Keeping it on an isolated host-only network means nothing on the internet can reach it, which is the same principle as network segmentation in real companies.
 
-![Metasploitable ifconfig](images/day1-ifconfig.jpg)
+![Metasploitable ifconfig](day1-ifconfig.jpg)
 *Target IP confirmed on `eth0`: 192.168.56.101, inside the host-only network (192.168.56.0/24).*
 
 ---
@@ -34,7 +34,7 @@ Result: 4/4 packets received, 0% loss, about 1 ms latency. Attacker and target c
 nmap -sV 192.168.56.101
 ```
 
-![Nmap scan results](images/day1-nmap.jpg)
+![Nmap scan results](day1-nmap.jpg)
 
 **Result:** 23 open TCP ports out of the 1,000 most common ports scanned. That's a huge attack surface; a well-configured server usually exposes only a handful.
 
