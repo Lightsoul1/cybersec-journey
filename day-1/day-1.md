@@ -12,7 +12,7 @@
 | Attacker | Kali Linux | NAT (internet) + Host-only (lab) | — |
 | Target | Metasploitable 2 | Host-only **only** | `192.168.56.101` |
 
-- **Host:** HP Victus (i5 13th gen, 16 GB RAM)
+- **Host:**  Laptop
 - **Hypervisor:** VirtualBox
 - **Why host-only?** Metasploitable is deliberately vulnerable. Keeping it on an isolated host-only network means nothing on the internet can reach it, which is the same principle as network segmentation in real companies.
 
