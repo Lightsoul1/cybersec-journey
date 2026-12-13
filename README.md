@@ -14,6 +14,8 @@ Hands-on learning log by **Harshit Gupta**: building, breaking and defending sys
 | [Day 1](day-1/day-1.md) | Home lab + reconnaissance | Built an isolated lab; Nmap found 23 open ports, 6 rated critical |
 | [Day 2](python/password-checker.py) | Python basics | Password strength checker with common-password list and scoring |
 | [Day 2](python/log-analyzer/log_analyzer.py) | Python for SOC | Log analyser that detects SSH brute-force attempts per IP |
+| [Day 2](python/port-scanner.py) | Python networking | Built a TCP port scanner with sockets; results matched Nmap exactly |
+| [Day 3](day-3/day-3.md) | Packet analysis | Compared my scanner vs Nmap SYN scan in Wireshark; found Nmap's Win=1024 fingerprint |
 
 ## 🧪 Lab
 VirtualBox · Kali Linux (attacker) · Metasploitable 2 (target) · isolated host-only network
