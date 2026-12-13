@@ -15,7 +15,7 @@
 - Capture interface: `eth1` (isolated host-only lab network)
 - Display filter: `ip.addr == 192.168.56.101 && tcp.port == 21`
 - Scans compared, both against port 21 (FTP):
-  1. My own Python scanner ([port-scanner.py](../python/port-scanner.py)), which uses `socket.connect_ex()`
+  1. My own Python scanner ([port-scanner.py](day-2/python/port-scanner.py)), which uses `socket.connect_ex()`
   2. `sudo nmap -sS -p 21 192.168.56.101`
 
 ![Wireshark capture: my scanner vs Nmap SYN scan](day3-wireshark.png)
