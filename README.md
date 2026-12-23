@@ -19,6 +19,7 @@ Hands-on learning log by **Harshit Gupta**: building, breaking and defending sys
 | [Day 4](week-1/day-4/python/scan-detector.py) | Network detection | Built a Scapy port-scan detector: alerts once per IP after 10+ different ports, avoiding alert fatigue |
 | [Day 5](week-2/day-5/vsftpd-234-backdoor.md) | Exploitation | Rooted Metasploitable via the vsftpd 2.3.4 backdoor (CVE-2011-2523), manually and with Metasploit; full pentest finding |
 | [Day 6](week-2/day-6/samba-usermap-injection.md) | Exploitation | Rooted Metasploitable via Samba command injection (CVE-2007-2447); covers the OS command injection bug class |
+| [Day 7](week-2/day-6/privilege-escalation-suid-nmap.md) | Privilege escalation | Chained distcc foothold → SUID nmap abuse to escalate daemon → root; full foothold-to-root chain |
 
 ## 🧪 Lab
 VirtualBox · Kali Linux (attacker) · Metasploitable 2 (target) · isolated host-only network
