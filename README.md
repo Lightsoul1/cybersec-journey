@@ -21,6 +21,7 @@ Hands-on learning log by **Harshit Gupta**: building, breaking and defending sys
 | [Day 6](week-2/day-6/samba-usermap-injection.md) | Exploitation | Rooted Metasploitable via Samba command injection (CVE-2007-2447); covers the OS command injection bug class |
 | [Day 7](week-2/day-7/privilege-escalation-suid-nmap.md) | Privilege escalation | Chained distcc foothold → SUID nmap abuse to escalate daemon → root; full foothold-to-root chain |
 | [Day 8](week-2/day-8/weak-credentials-bruteforce.md) | Credential attack | Brute-forced weak default credentials with Hydra; adapted across SSH/Telnet/FTP when tools failed |
+| [Week 2 Report](week-2/penetration-test-report.md) | **Capstone** | Full penetration test report: 4 vulnerability classes chained to root, with exec summary, attack narrative & remediation |
 
 ## 🧪 Lab
 VirtualBox · Kali Linux (attacker) · Metasploitable 2 (target) · isolated host-only network
