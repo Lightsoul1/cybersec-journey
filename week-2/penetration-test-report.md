@@ -105,9 +105,9 @@ Every objective was achieved: the host was fully compromised through four indepe
 
 ## Appendix — Detailed Findings
 
-- [Finding 1 — vsftpd 2.3.4 backdoor](vsftpd-234-backdoor.md)
-- [Finding 2 — Samba command injection](samba-usermap-injection.md)
-- [Finding 3 — Privilege escalation via SUID nmap](privilege-escalation-suid-nmap.md)
-- [Finding 4 — Weak / default credentials](weak-credentials-bruteforce.md)
+- [Finding 1 — vsftpd 2.3.4 backdoor](day-5/vsftpd-234-backdoor.md)
+- [Finding 2 — Samba command injection](day-6/samba-usermap-injection.md)
+- [Finding 3 — Privilege escalation via SUID nmap](day-7/privilege-escalation-suid-nmap.md)
+- [Finding 4 — Weak / default credentials](day-8/weak-credentials-bruteforce.md)
 
 **Tools used:** Nmap, Metasploit Framework, Hydra, netcat, Wireshark, Kali Linux.
